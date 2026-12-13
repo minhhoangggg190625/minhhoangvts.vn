@@ -102,28 +102,29 @@ const btnTinhLai = document.getElementById("btnTinhLai");
            VÍ TRẢ SAU
         ========================= */
 
-        momo: 0.15,
+       momo: 0.06,
 
-        zalopay: 0.15,
+zalopay: 0.06,
 
-        vnpay: 0.15,
+vnpay: 0.06,
 
-        shopeepay: 0.15,
+shopeepay: 0.15,
 
-        tiktokpay: 0.15,
+tiktokpay: 0.15,
 
-        kredivo: 0.15,
+kredivo: 0.06,
 
-        cake: 0.15,
+cake: 0.06,
 
-        muadee: 0.15,
+muadee: 0.06,
 
-        "viettel-money": 0.15,
+"viettel-money": 0.06,
 
-        "homepaylater": 0.15,
+"homepaylater": 0.06,
 
-        "fe-paylater": 0.15,
+"fe-paylater": 0.06,
 
+"other-wallet": 0.15,
         "other-wallet": 0.15,
 
 
@@ -131,17 +132,17 @@ const btnTinhLai = document.getElementById("btnTinhLai");
            THẺ TÍN DỤNG
         ========================= */
 
-        tpbank: 0.06,
+        tpbank: 0.05,
 
-        bidv: 0.06,
+        bidv: 0.05,
 
-        hdbank: 0.06,
+        hdbank: 0.05,
 
-        liobank: 0.06,
+        liobank: 0.05,
 
-        hdsaison: 0.06,
+        hdsaison: 0.05,
 
-        "cake-credit": 0.06,
+        "cake-credit": 0.05,
 
         "other-credit": 0.06
     };
