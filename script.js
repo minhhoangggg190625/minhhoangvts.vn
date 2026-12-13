@@ -98,69 +98,7 @@ const btnTinhLai = document.getElementById("btnTinhLai");
 
     const feeRates = {
 
-        /* =========================
-           VÍ TRẢ SAU
-        ========================= */
-
-       momo: 6,
-
-zalopay: 0.06,
-
-vnpay: 0.06,
-
-shopeepay: 0.15,
-
-tiktokpay: 0.15,
-
-kredivo: 0.06,
-
-cake: 0.06,
-
-muadee: 0.06,
-
-"viettel-money": 0.06,
-
-"homepaylater": 0.06,
-
-"fe-paylater": 0.06,
-
-"other-wallet": 0.15,
-        
-
-
-        /* =========================
-           THẺ TÍN DỤNG
-        ========================= */
-
-        tpbank: 0.05,
-
-        bidv: 0.05,
-
-        hdbank: 0.05,
-
-        liobank: 0.05,
-
-        hdsaison: 0.05,
-
-        "cake-credit": 0.05,
-
-        "other-credit": 0.06
-    };
-
-
-    /* =====================================================
-       HÀM FORMAT TIỀN
-    ===================================================== */
-
-    function formatMoney(number) {
-
-        number = Number(number) || 0;
-
-        return new Intl.NumberFormat("vi-VN").format(number) + " VNĐ";
-
-    }
-
-
+    
     /* =====================================================
        HÀM LẤY SỐ TỪ Ô NHẬP
     ===================================================== */
