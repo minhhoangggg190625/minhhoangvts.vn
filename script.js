@@ -102,7 +102,7 @@ const btnTinhLai = document.getElementById("btnTinhLai");
            VÍ TRẢ SAU
         ========================= */
 
-       momo: 0.06,
+       momo: 6,
 
 zalopay: 0.06,
 
