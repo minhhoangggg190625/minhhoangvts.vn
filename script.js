@@ -758,27 +758,27 @@ const providers = {
 const feeRates = {
 
     vi: {
-        "MoMo": 15,
-        "ZaloPay": 15,
-        "Kredivo": 15,
-        "VNPay": 15,
-        "Cake": 15,
-        "Muadee": 15,
-        "Viettel Money": 15,
-        "FE PayLater": 15,
-        "ShopeePay Later": 15,
-        "TikTok Pay Later": 15,
-        "Home PayLater": 15,
-        "Các ví trả sau khác": 15
+        "MoMo": 6,
+        "ZaloPay": 6,
+        "Kredivo": 6,
+        "VNPay": 6,
+        "Cake": 6,
+        "Muadee": 6,
+        "Viettel Money": 6,
+        "FE PayLater": 6,
+        "ShopeePay Later": 12-15,
+        "TikTok Pay Later": 12-15,
+        "Home PayLater": 6,
+        "Các ví trả sau khác": 6
     },
 
     the: {
-        "TPBank": 6,
-        "Liobank": 6,
-        "BIDV": 6,
-        "HDBank": 6,
-        "HDSaiSon": 6,
-        "Cake": 6,
+        "TPBank": 5,
+        "Liobank": 5,
+        "BIDV": 5,
+        "HDBank": 5,
+        "HDSaiSon": 5,
+        "Cake": 5,
         "Các loại thẻ tín dụng khác": 6
     }
 
