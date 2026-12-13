@@ -125,7 +125,7 @@ muadee: 0.06,
 "fe-paylater": 0.06,
 
 "other-wallet": 0.15,
-        "other-wallet": 0.15,
+        
 
 
         /* =========================
@@ -766,8 +766,8 @@ const feeRates = {
         "Muadee": 6,
         "Viettel Money": 6,
         "FE PayLater": 6,
-        "ShopeePay Later": 12-15,
-        "TikTok Pay Later": 12-15,
+        "ShopeePay Later": 13,
+        "TikTok Pay Later": 13,
         "Home PayLater": 6,
         "Các ví trả sau khác": 6
     },
