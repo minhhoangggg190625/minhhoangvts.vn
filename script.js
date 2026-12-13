@@ -750,6 +750,41 @@ const providers = {
 
 };
 
+
+// ==========================================
+// MỨC PHÍ
+// ==========================================
+
+const feeRates = {
+
+    vi: {
+        "MoMo": 6,
+        "ZaloPay": 6,
+        "Kredivo": 6,
+        "VNPay": 6,
+        "Cake": 6,
+        "Muadee": 6,
+        "Viettel Money": 6,
+        "FE PayLater": 6,
+        "ShopeePay Later": 13,
+        "TikTok Pay Later": 13,
+        "Home PayLater": 6,
+        "Các ví trả sau khác": 6
+    },
+
+    the: {
+        "TPBank": 5,
+        "Liobank": 5,
+        "BIDV": 5,
+        "HDBank": 5,
+        "HDSaiSon": 5,
+        "Cake": 5,
+        "Các loại thẻ tín dụng khác": 6
+    }
+
+};
+
+
 // ==========================================
 // LẤY ELEMENT
 // ==========================================
