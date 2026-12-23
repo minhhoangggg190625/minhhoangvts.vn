@@ -102,7 +102,7 @@ const btnTinhLai = document.getElementById("btnTinhLai");
            VÍ TRẢ SAU
         ========================= */
 
-       momo: 6,
+       momo: 0.06,
 
 zalopay: 0.06,
 
@@ -925,9 +925,8 @@ calculateBtn.addEventListener("click", function () {
     const fee =
         Math.round(amount * rate / 100);
 
-    const receive =
-        amount - fee;
-
+   const receive =
+    Math.round(amount * (1 - rate / 100));
 
     // ==========================
     // ĐƯA DỮ LIỆU RA KẾT QUẢ
