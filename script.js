@@ -102,7 +102,7 @@ const btnTinhLai = document.getElementById("btnTinhLai");
            VÍ TRẢ SAU
         ========================= */
 
-       momo: 6,
+momo: 0.06,
 
 zalopay: 0.06,
 
@@ -327,51 +327,45 @@ muadee: 0.06,
        TÌM MỨC PHÍ
     ===================================================== */
 
-    function getFeeRate() {
+function getFeeRate() {
+    const providerValue = provider
+        ? provider.value.toLowerCase().trim()
+        : "";
 
-        const providerValue =
-            provider
-                ? provider.value
-                : "";
+    const providerMap = {
+        "momo": "momo",
+        "zalopay": "zalopay",
+        "vnpay": "vnpay",
+        "shopeepay later": "shopeepay",
+        "shopeepay": "shopeepay",
+        "tiktok pay later": "tiktokpay",
+        "tiktokpay": "tiktokpay",
+        "kredivo": "kredivo",
+        "cake": "cake",
+        "muadee": "muadee",
+        "viettel money": "viettel-money",
+        "home paylater": "homepaylater",
+        "fe paylater": "fe-paylater",
+        "các ví trả sau khác": "other-wallet",
+        "tpbank": "tpbank",
+        "bidv": "bidv",
+        "hdbank": "hdbank",
+        "liobank": "liobank",
+        "hdsaison": "hdsaison",
+        "cake-credit": "cake-credit",
+        "các loại thẻ tín dụng khác": "other-credit"
+    };
 
-        /* Có trong bảng phí */
+    const key = providerMap[providerValue];
 
-        if (
-            providerValue &&
-            feeRates[
-                providerValue
-            ] !== undefined
-        ) {
-
-            return feeRates[
-                providerValue
-            ];
-
-        }
-
-
-        /* Nếu không có */
-
-        const serviceName =
-            getServiceName();
-
-
-        /* Thẻ tín dụng */
-
-        if (
-            serviceName === "Thẻ tín dụng"
-        ) {
-
-            return 0.06;
-
-        }
-
-
-        /* Ví trả sau */
-
-        return 0.15;
-
+    if (key && feeRates[key] !== undefined) {
+        return feeRates[key];
     }
+
+    return getServiceName() === "Thẻ tín dụng"
+        ? 0.06
+        : 0.06;
+}
 
 
     /* =====================================================
