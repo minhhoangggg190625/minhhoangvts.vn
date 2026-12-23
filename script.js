@@ -102,7 +102,7 @@ const btnTinhLai = document.getElementById("btnTinhLai");
            VÍ TRẢ SAU
         ========================= */
 
-       momo: 0.06,
+       momo: 6,
 
 zalopay: 0.06,
 
@@ -484,7 +484,100 @@ if (newResultButtons) {
        NÚT TÍNH PHÍ
     ===================================================== */
 
-   
+    if (calculateBtn) {
+
+        calculateBtn.addEventListener(
+            "click",
+            function () {
+
+                /* Lấy số tiền */
+
+                const amount =
+                    getAmount();
+
+
+                /* =========================
+                   KIỂM TRA SỐ TIỀN
+                ========================= */
+
+                if (
+                    !amount ||
+                    amount <= 0
+                ) {
+
+                    alert(
+                        "Vui lòng nhập số tiền cần rút."
+                    );
+
+                    if (amountInput) {
+
+                        amountInput.focus();
+
+                    }
+
+                    return;
+
+                }
+
+
+                /* =========================
+                   GIỚI HẠN SỐ TIỀN
+                   
+                   Nếu website của bạn
+                   không cần giới hạn thì
+                   có thể bỏ phần này.
+                ========================= */
+
+                if (
+                    amount < 100000
+                ) {
+
+                    alert(
+                        "Số tiền tối thiểu là 100.000 VNĐ."
+                    );
+
+                    return;
+
+                }
+
+
+                /* =========================
+                   TÍNH PHÍ
+                ========================= */
+
+                const rate =
+                    getFeeRate();
+
+
+                const fee =
+                    Math.round(
+                        amount * rate
+                    );
+
+
+                /* =========================
+                   TIỀN KHÁCH NHẬN
+                ========================= */
+
+                const receive =
+                    amount - fee;
+
+
+                /* =========================
+                   HIỂN THỊ
+                ========================= */
+
+                showResult(
+                    amount,
+                    rate,
+                    fee,
+                    receive
+                );
+
+            }
+        );
+
+    }
 
 
     /* =====================================================
@@ -832,8 +925,9 @@ calculateBtn.addEventListener("click", function () {
     const fee =
         Math.round(amount * rate / 100);
 
-   const receive =
-    Math.round(amount * (1 - rate / 100));
+    const receive =
+        amount - fee;
+
 
     // ==========================
     // ĐƯA DỮ LIỆU RA KẾT QUẢ
